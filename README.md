@@ -9,7 +9,7 @@ A simplified command line interpreter written in C++, built as a university proj
 - Redirection of input (`<`) and output (`>` to overwrite, `>>` to append)
 - Pipes (`|`) that connect the output of one command to the input of the next
 - Batch execution of command files
-- Lexical, syntax, and semantic error reporting, including the position of invalid characters
+- Lexical, syntax, and semantic error reporting
 - Designed for extension with new commands and options
 
 ## Supported commands
